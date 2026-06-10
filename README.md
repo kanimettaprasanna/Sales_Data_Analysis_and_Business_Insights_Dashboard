@@ -62,6 +62,37 @@ project1_sales_dashboard/
 └── README.md
 ```
 
+## 📊 Visualizations
+
+### Revenue Trend
+
+![Revenue Trend](docs/01_revenue_trend.png)
+
+### Category Performance
+
+![Category Performance](docs/02_category_performance.png)
+
+### Customer RFM Segmentation
+
+![RFM Segments](docs/03_rfm_segments.png)
+
+### Regional Performance Heatmap
+
+![Regional Heatmap](docs/04_regional_heatmap.png)
+
+### Seasonal Decomposition
+
+![Seasonal Decomposition](docs/05_seasonal_decomposition.png)
+
+### Channel & Discount Analysis
+
+![Channel Discount Analysis](docs/06_channel_discount.png)
+
+### Revenue Forecast
+
+![Revenue Forecast](docs/07_sales_forecast.png)
+
+
 ---
 
 ## 🚀 Quick Start
