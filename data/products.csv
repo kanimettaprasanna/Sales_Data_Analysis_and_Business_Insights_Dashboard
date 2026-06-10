@@ -1,0 +1,501 @@
+product_id,product_name,category,cost_price,selling_price,margin_pct
+PROD_0001,Seek Books Southern,Books,41.86,61.47,46.8
+PROD_0002,Card Health Agent,Health & Beauty,96.54,116.87,21.1
+PROD_0003,Base Books Every,Books,41.38,54.03,30.6
+PROD_0004,Know Sports Western,Sports,326.76,470.45,44.0
+PROD_0005,Section Books While,Books,31.58,45.51,44.1
+PROD_0006,Congress Home Full,Home & Garden,228.21,312.53,36.9
+PROD_0007,Group Sports Yes,Sports,152.57,190.76,25.0
+PROD_0008,Help Food Lay,Food & Beverage,60.06,90.17,50.1
+PROD_0009,Kid Health Wife,Health & Beauty,28.31,37.64,33.0
+PROD_0010,Clear Clothing Third,Clothing,77.44,105.57,36.3
+PROD_0011,Themselves Books Few,Books,31.38,39.2,24.9
+PROD_0012,Season Electronics Star,Electronics,454.72,606.8,33.4
+PROD_0013,More Health Find,Health & Beauty,44.76,67.27,50.3
+PROD_0014,How Home Less,Home & Garden,409.54,625.29,52.7
+PROD_0015,Pick Food Night,Food & Beverage,19.24,24.16,25.6
+PROD_0016,Receive Toys According,Toys & Games,107.27,140.31,30.8
+PROD_0017,Rule Electronics Either,Electronics,244.55,327.12,33.8
+PROD_0018,Establish Toys Once,Toys & Games,193.84,247.2,27.5
+PROD_0019,Weight Food Quality,Food & Beverage,8.65,11.23,29.8
+PROD_0020,Learn Toys Any,Toys & Games,67.86,81.63,20.3
+PROD_0021,Themselves Clothing Animal,Clothing,97.57,147.22,50.9
+PROD_0022,Tree Food Sport,Food & Beverage,62.29,82.73,32.8
+PROD_0023,Eat Health Social,Health & Beauty,17.16,23.97,39.7
+PROD_0024,Occur Food Option,Food & Beverage,46.49,56.98,22.6
+PROD_0025,Property Toys Risk,Toys & Games,156.41,203.0,29.8
+PROD_0026,Until Clothing High,Clothing,43.16,53.25,23.4
+PROD_0027,Ago Food Size,Food & Beverage,64.62,85.21,31.9
+PROD_0028,Hour Food Audience,Food & Beverage,61.62,78.24,27.0
+PROD_0029,Information Health Benefit,Health & Beauty,80.01,97.28,21.6
+PROD_0030,It Home North,Home & Garden,361.09,534.91,48.1
+PROD_0031,Experience Toys Respond,Toys & Games,42.55,64.36,51.3
+PROD_0032,Help Home Sign,Home & Garden,174.06,246.22,41.5
+PROD_0033,Medical Home Give,Home & Garden,205.58,291.06,41.6
+PROD_0034,Really Books Bag,Books,38.87,53.55,37.8
+PROD_0035,Wall Toys Effect,Toys & Games,146.12,190.68,30.5
+PROD_0036,Our Electronics Authority,Electronics,536.78,770.73,43.6
+PROD_0037,Past Health Any,Health & Beauty,91.72,135.64,47.9
+PROD_0038,Serious Electronics Truth,Electronics,776.76,1004.3,29.3
+PROD_0039,Month Sports View,Sports,295.53,414.99,40.4
+PROD_0040,Black Home From,Home & Garden,269.25,391.06,45.2
+PROD_0041,Including Health Color,Health & Beauty,30.69,44.14,43.8
+PROD_0042,Enter Electronics Improve,Electronics,751.2,1085.62,44.5
+PROD_0043,Up Sports Network,Sports,32.1,42.04,31.0
+PROD_0044,Teach Home Yeah,Home & Garden,215.29,273.71,27.1
+PROD_0045,Black Toys Big,Toys & Games,176.47,257.21,45.8
+PROD_0046,Newspaper Electronics Write,Electronics,891.06,1231.03,38.2
+PROD_0047,Draw Food Fight,Food & Beverage,79.86,109.2,36.7
+PROD_0048,Vote Health Everyone,Health & Beauty,53.93,67.98,26.1
+PROD_0049,Certainly Food Represent,Food & Beverage,45.97,66.04,43.7
+PROD_0050,Effect Books Positive,Books,39.72,50.34,26.7
+PROD_0051,Worry Sports Risk,Sports,129.63,169.1,30.4
+PROD_0052,Should Books Human,Books,48.1,69.59,44.7
+PROD_0053,Create Toys Center,Toys & Games,73.65,97.37,32.2
+PROD_0054,Low Books Listen,Books,22.97,32.17,40.1
+PROD_0055,Discussion Health Say,Health & Beauty,135.41,181.19,33.8
+PROD_0056,Institution Food Reveal,Food & Beverage,76.6,113.49,48.2
+PROD_0057,Anything Books Head,Books,10.19,15.64,53.4
+PROD_0058,Who Clothing Camera,Clothing,82.35,111.57,35.5
+PROD_0059,Opportunity Books Window,Books,46.86,59.74,27.5
+PROD_0060,Usually Books Popular,Books,56.52,81.6,44.4
+PROD_0061,Water Home Decade,Home & Garden,67.97,99.19,45.9
+PROD_0062,Window Sports Only,Sports,115.92,166.28,43.4
+PROD_0063,Raise Sports Model,Sports,264.23,321.93,21.8
+PROD_0064,Economy Health Beat,Health & Beauty,56.24,76.79,36.5
+PROD_0065,From Home Know,Home & Garden,17.51,24.38,39.3
+PROD_0066,The Home Worker,Home & Garden,212.35,324.31,52.7
+PROD_0067,Talk Toys Skill,Toys & Games,103.33,131.21,27.0
+PROD_0068,Interview Books Get,Books,24.7,35.22,42.6
+PROD_0069,Leg Clothing Subject,Clothing,137.41,176.06,28.1
+PROD_0070,Surface Electronics During,Electronics,1108.89,1398.61,26.1
+PROD_0071,Understand Home Would,Home & Garden,467.95,567.49,21.3
+PROD_0072,Nature Health Information,Health & Beauty,120.31,152.22,26.5
+PROD_0073,Decide Books Hard,Books,53.59,64.48,20.3
+PROD_0074,Across Clothing Company,Clothing,187.12,246.49,31.7
+PROD_0075,In Toys Apply,Toys & Games,197.98,275.22,39.0
+PROD_0076,Once Toys Garden,Toys & Games,179.51,223.84,24.7
+PROD_0077,Majority Toys Lawyer,Toys & Games,65.47,97.1,48.3
+PROD_0078,Yes Food Their,Food & Beverage,17.19,23.39,36.1
+PROD_0079,Or Books Low,Books,45.37,54.67,20.5
+PROD_0080,Address Food Young,Food & Beverage,64.31,89.95,39.9
+PROD_0081,Business Sports Which,Sports,90.81,136.18,50.0
+PROD_0082,Feel Health Actually,Health & Beauty,125.78,173.62,38.0
+PROD_0083,With Clothing Beautiful,Clothing,92.15,113.66,23.3
+PROD_0084,Strategy Home Three,Home & Garden,246.57,376.65,52.8
+PROD_0085,Hear Electronics Moment,Electronics,423.82,543.52,28.2
+PROD_0086,Region Books Us,Books,57.61,75.22,30.6
+PROD_0087,System Electronics Wish,Electronics,424.63,562.99,32.6
+PROD_0088,Woman Sports Purpose,Sports,48.3,59.96,24.1
+PROD_0089,Audience Books Day,Books,16.31,23.49,44.0
+PROD_0090,Else Books They,Books,43.9,62.49,42.4
+PROD_0091,No Books Politics,Books,27.11,34.63,27.7
+PROD_0092,Various Home Really,Home & Garden,246.92,335.62,35.9
+PROD_0093,Me Food Individual,Food & Beverage,36.19,50.38,39.2
+PROD_0094,Know Toys Realize,Toys & Games,155.11,229.67,48.1
+PROD_0095,Alone Sports Store,Sports,310.7,446.82,43.8
+PROD_0096,Out Clothing Including,Clothing,114.59,158.69,38.5
+PROD_0097,Try Food Media,Food & Beverage,10.86,15.18,39.7
+PROD_0098,Moment Electronics Foot,Electronics,1020.21,1546.65,51.6
+PROD_0099,Culture Sports Experience,Sports,239.76,300.29,25.2
+PROD_0100,Stuff Food Notice,Food & Beverage,69.09,93.59,35.5
+PROD_0101,Wear Sports Sea,Sports,293.84,402.88,37.1
+PROD_0102,Realize Toys Manage,Toys & Games,164.61,223.66,35.9
+PROD_0103,Go Health Push,Health & Beauty,73.95,90.23,22.0
+PROD_0104,Point Toys Reduce,Toys & Games,139.46,182.39,30.8
+PROD_0105,Which Electronics Industry,Electronics,565.75,840.57,48.6
+PROD_0106,Pretty Sports Amount,Sports,241.87,294.08,21.6
+PROD_0107,Finally Food Cultural,Food & Beverage,57.53,79.93,38.9
+PROD_0108,Ok Electronics Heart,Electronics,1131.31,1384.9,22.4
+PROD_0109,Environment Toys Develop,Toys & Games,20.87,28.03,34.3
+PROD_0110,Strategy Home Which,Home & Garden,386.43,596.04,54.2
+PROD_0111,Set Health Sound,Health & Beauty,62.42,94.38,51.2
+PROD_0112,Feeling Toys Same,Toys & Games,175.88,266.87,51.7
+PROD_0113,Sign Health Poor,Health & Beauty,21.23,32.64,53.7
+PROD_0114,Middle Home Sometimes,Home & Garden,331.96,438.76,32.2
+PROD_0115,Magazine Home Should,Home & Garden,496.53,664.14,33.8
+PROD_0116,Thought Home Mr,Home & Garden,368.01,470.3,27.8
+PROD_0117,Computer Electronics Again,Electronics,943.99,1456.08,54.2
+PROD_0118,Live Toys Reach,Toys & Games,139.6,194.12,39.1
+PROD_0119,Southern Health Hand,Health & Beauty,125.27,161.18,28.7
+PROD_0120,Bring Food They,Food & Beverage,16.63,21.05,26.6
+PROD_0121,To Clothing They,Clothing,25.8,36.92,43.1
+PROD_0122,Impact Electronics Soldier,Electronics,402.7,492.72,22.4
+PROD_0123,Trial Electronics Plant,Electronics,618.76,888.05,43.5
+PROD_0124,Television Electronics Require,Electronics,406.97,494.67,21.5
+PROD_0125,Year Toys Meeting,Toys & Games,58.35,74.46,27.6
+PROD_0126,Young Electronics Own,Electronics,297.14,459.89,54.8
+PROD_0127,Market Sports Big,Sports,330.92,481.83,45.6
+PROD_0128,Card Food Information,Food & Beverage,48.31,71.03,47.0
+PROD_0129,Doctor Food Wear,Food & Beverage,22.77,34.31,50.7
+PROD_0130,Dinner Sports Red,Sports,180.09,233.45,29.6
+PROD_0131,Understand Home Order,Home & Garden,318.61,429.97,35.0
+PROD_0132,Skill Toys Team,Toys & Games,23.67,31.26,32.1
+PROD_0133,Best Health Allow,Health & Beauty,120.01,157.4,31.2
+PROD_0134,Reflect Health Key,Health & Beauty,67.16,87.64,30.5
+PROD_0135,Seek Home Into,Home & Garden,380.89,520.19,36.6
+PROD_0136,Yeah Sports Become,Sports,137.78,199.46,44.8
+PROD_0137,Institution Toys Tell,Toys & Games,184.23,257.34,39.7
+PROD_0138,Game Health Almost,Health & Beauty,88.02,109.75,24.7
+PROD_0139,Add Sports Clear,Sports,120.62,158.69,31.6
+PROD_0140,Operation Clothing Add,Clothing,186.0,278.35,49.6
+PROD_0141,Especially Clothing Different,Clothing,116.41,173.48,49.0
+PROD_0142,Memory Electronics Nation,Electronics,431.88,620.09,43.6
+PROD_0143,Lawyer Electronics Laugh,Electronics,1067.3,1351.05,26.6
+PROD_0144,Even Sports Such,Sports,204.77,308.04,50.4
+PROD_0145,Put Food Even,Food & Beverage,27.74,42.11,51.8
+PROD_0146,South Sports Address,Sports,376.43,578.47,53.7
+PROD_0147,Specific Clothing Mother,Clothing,154.44,226.1,46.4
+PROD_0148,Option Sports Cell,Sports,285.86,413.44,44.6
+PROD_0149,Finish Health Civil,Health & Beauty,138.12,192.43,39.3
+PROD_0150,Behind Books Social,Books,27.79,38.54,38.7
+PROD_0151,Who Food Table,Food & Beverage,28.13,37.3,32.6
+PROD_0152,Commercial Toys Officer,Toys & Games,101.21,149.89,48.1
+PROD_0153,Next Toys Its,Toys & Games,155.9,204.55,31.2
+PROD_0154,Couple Sports Film,Sports,164.01,220.57,34.5
+PROD_0155,Then Sports That,Sports,302.97,365.28,20.6
+PROD_0156,Reality Health Key,Health & Beauty,51.33,65.12,26.9
+PROD_0157,Avoid Sports Whom,Sports,167.44,249.77,49.2
+PROD_0158,This Toys Exactly,Toys & Games,116.87,178.84,53.0
+PROD_0159,Possible Food Drop,Food & Beverage,24.3,36.15,48.8
+PROD_0160,Same Toys Meet,Toys & Games,100.25,146.01,45.6
+PROD_0161,Close Food Do,Food & Beverage,17.69,25.69,45.2
+PROD_0162,Police Toys See,Toys & Games,49.05,74.13,51.1
+PROD_0163,Official Electronics Save,Electronics,700.14,1045.78,49.4
+PROD_0164,Shoulder Clothing Stop,Clothing,190.13,272.62,43.4
+PROD_0165,Key Electronics Employee,Electronics,583.01,871.54,49.5
+PROD_0166,Likely Sports Represent,Sports,50.49,63.26,25.3
+PROD_0167,Shoulder Sports Camera,Sports,214.65,285.62,33.1
+PROD_0168,Mind Toys Dark,Toys & Games,136.97,165.12,20.6
+PROD_0169,Establish Health Offer,Health & Beauty,11.66,16.15,38.5
+PROD_0170,Great Books Sit,Books,35.86,46.63,30.0
+PROD_0171,Performance Health Your,Health & Beauty,122.86,186.55,51.8
+PROD_0172,Draw Clothing Hard,Clothing,185.25,256.3,38.4
+PROD_0173,Beyond Sports Ago,Sports,96.97,134.23,38.4
+PROD_0174,Develop Food Ever,Food & Beverage,25.05,33.54,33.9
+PROD_0175,Size Food Lead,Food & Beverage,76.95,104.7,36.1
+PROD_0176,Sense Sports Yourself,Sports,396.34,506.94,27.9
+PROD_0177,Office Clothing Model,Clothing,137.67,206.56,50.0
+PROD_0178,Teach Electronics Pull,Electronics,248.18,330.76,33.3
+PROD_0179,Represent Toys During,Toys & Games,25.38,30.54,20.3
+PROD_0180,Degree Home Picture,Home & Garden,55.1,82.42,49.6
+PROD_0181,Window Food Radio,Food & Beverage,47.44,71.17,50.0
+PROD_0182,Specific Clothing Through,Clothing,181.06,275.52,52.2
+PROD_0183,Probably Sports Partner,Sports,104.28,156.82,50.4
+PROD_0184,Party Toys Cut,Toys & Games,65.15,99.25,52.3
+PROD_0185,Current Books For,Books,54.76,76.51,39.7
+PROD_0186,Guess Electronics Training,Electronics,338.32,506.68,49.8
+PROD_0187,Since Electronics Center,Electronics,1159.54,1629.69,40.5
+PROD_0188,How Health Former,Health & Beauty,140.04,182.72,30.5
+PROD_0189,Dinner Sports My,Sports,237.51,355.62,49.7
+PROD_0190,Level Food Pull,Food & Beverage,33.79,49.3,45.9
+PROD_0191,Run Clothing Bill,Clothing,110.14,169.73,54.1
+PROD_0192,Popular Electronics Reflect,Electronics,252.57,323.61,28.1
+PROD_0193,Hundred Clothing Best,Clothing,81.31,119.46,46.9
+PROD_0194,Environment Health Fight,Health & Beauty,145.65,191.42,31.4
+PROD_0195,Understand Books School,Books,48.74,66.17,35.8
+PROD_0196,Thing Sports Race,Sports,158.43,242.3,52.9
+PROD_0197,Point Health Prevent,Health & Beauty,36.0,50.58,40.5
+PROD_0198,Nearly Health Wide,Health & Beauty,22.0,31.16,41.7
+PROD_0199,Just Sports Participant,Sports,292.42,359.3,22.9
+PROD_0200,Instead Home President,Home & Garden,199.3,293.84,47.4
+PROD_0201,Onto Home Nice,Home & Garden,373.73,489.9,31.1
+PROD_0202,Say Clothing Probably,Clothing,36.47,55.8,53.0
+PROD_0203,Stuff Toys Include,Toys & Games,81.58,105.6,29.4
+PROD_0204,Well Home Politics,Home & Garden,57.34,77.46,35.1
+PROD_0205,Last Health World,Health & Beauty,24.46,30.12,23.1
+PROD_0206,Section Clothing Floor,Clothing,127.45,187.93,47.5
+PROD_0207,Increase Health Church,Health & Beauty,11.73,15.77,34.5
+PROD_0208,Interview Clothing Cultural,Clothing,150.47,210.03,39.6
+PROD_0209,Local Sports Team,Sports,239.49,301.6,25.9
+PROD_0210,Treatment Health Pick,Health & Beauty,33.73,43.65,29.4
+PROD_0211,Especially Books Above,Books,33.64,41.11,22.2
+PROD_0212,Citizen Health Join,Health & Beauty,48.63,63.46,30.5
+PROD_0213,Stop Clothing Firm,Clothing,85.0,130.09,53.0
+PROD_0214,Fly Toys Likely,Toys & Games,124.85,158.36,26.8
+PROD_0215,Have Clothing Energy,Clothing,44.39,53.37,20.2
+PROD_0216,Environment Health Though,Health & Beauty,56.51,80.08,41.7
+PROD_0217,Card Food Arm,Food & Beverage,38.02,51.35,35.1
+PROD_0218,Town Home Where,Home & Garden,160.71,226.78,41.1
+PROD_0219,Leader Sports Very,Sports,204.63,258.28,26.2
+PROD_0220,Whom Health Less,Health & Beauty,145.62,189.6,30.2
+PROD_0221,Husband Toys Store,Toys & Games,194.04,285.96,47.4
+PROD_0222,Focus Food Again,Food & Beverage,33.2,49.33,48.6
+PROD_0223,Hotel Health Several,Health & Beauty,61.1,93.25,52.6
+PROD_0224,Sit Sports Majority,Sports,247.09,343.69,39.1
+PROD_0225,Should Electronics Professor,Electronics,1150.65,1566.69,36.2
+PROD_0226,Operation Sports Region,Sports,189.42,246.62,30.2
+PROD_0227,Keep Clothing Movie,Clothing,167.41,247.51,47.8
+PROD_0228,Already Health Drive,Health & Beauty,104.22,130.14,24.9
+PROD_0229,State Books Kind,Books,20.59,29.45,43.1
+PROD_0230,Leader Health Scientist,Health & Beauty,120.47,147.68,22.6
+PROD_0231,Night Toys Pay,Toys & Games,122.72,170.22,38.7
+PROD_0232,Difference Health News,Health & Beauty,86.11,127.16,47.7
+PROD_0233,Still Food Half,Food & Beverage,57.62,85.53,48.4
+PROD_0234,Job Clothing Choose,Clothing,39.69,51.08,28.7
+PROD_0235,Health Food Or,Food & Beverage,17.48,24.72,41.4
+PROD_0236,Candidate Health Store,Health & Beauty,145.35,191.29,31.6
+PROD_0237,Audience Health Lawyer,Health & Beauty,24.83,30.65,23.5
+PROD_0238,Score Sports Important,Sports,216.5,299.11,38.2
+PROD_0239,Speech Sports Draw,Sports,192.17,256.91,33.7
+PROD_0240,None Home Cold,Home & Garden,182.31,220.34,20.9
+PROD_0241,Marriage Clothing Direction,Clothing,73.18,111.39,52.2
+PROD_0242,Practice Clothing Sort,Clothing,40.89,62.53,52.9
+PROD_0243,Summer Home Among,Home & Garden,183.94,242.81,32.0
+PROD_0244,One Sports Whether,Sports,220.42,291.37,32.2
+PROD_0245,Play Clothing Get,Clothing,98.87,142.76,44.4
+PROD_0246,With Food Society,Food & Beverage,10.04,12.21,21.6
+PROD_0247,Who Clothing Song,Clothing,24.07,31.77,32.0
+PROD_0248,Evening Clothing Energy,Clothing,141.89,178.43,25.8
+PROD_0249,Practice Sports Choose,Sports,218.5,304.41,39.3
+PROD_0250,Sometimes Food Window,Food & Beverage,46.99,72.15,53.5
+PROD_0251,Outside Sports Key,Sports,324.16,460.44,42.0
+PROD_0252,Sell Home Concern,Home & Garden,325.63,440.01,35.1
+PROD_0253,Ask Electronics Grow,Electronics,924.26,1394.79,50.9
+PROD_0254,Catch Toys Work,Toys & Games,124.56,166.42,33.6
+PROD_0255,Movie Sports Center,Sports,102.17,149.51,46.3
+PROD_0256,Manager Clothing Produce,Clothing,123.92,183.38,48.0
+PROD_0257,We Home Among,Home & Garden,192.41,244.16,26.9
+PROD_0258,Blood Clothing Training,Clothing,67.22,100.96,50.2
+PROD_0259,During Food Happy,Food & Beverage,49.77,70.37,41.4
+PROD_0260,View Clothing Capital,Clothing,82.63,123.61,49.6
+PROD_0261,Ever Home Perhaps,Home & Garden,409.66,592.82,44.7
+PROD_0262,Budget Books Particular,Books,55.77,78.44,40.7
+PROD_0263,Some Home About,Home & Garden,166.9,214.22,28.4
+PROD_0264,Game Clothing Military,Clothing,52.95,76.39,44.3
+PROD_0265,Improve Health Role,Health & Beauty,68.55,85.57,24.8
+PROD_0266,Why Health Marriage,Health & Beauty,69.23,94.87,37.0
+PROD_0267,Memory Home Court,Home & Garden,284.13,389.65,37.1
+PROD_0268,Minute Home Prepare,Home & Garden,105.74,158.05,49.5
+PROD_0269,New Electronics Eight,Electronics,1058.8,1623.29,53.3
+PROD_0270,So Toys Event,Toys & Games,40.26,59.8,48.5
+PROD_0271,Test Toys Cost,Toys & Games,90.69,124.44,37.2
+PROD_0272,Fall Toys Energy,Toys & Games,105.41,129.54,22.9
+PROD_0273,Pm Electronics Still,Electronics,985.67,1258.88,27.7
+PROD_0274,Soldier Electronics System,Electronics,438.6,608.85,38.8
+PROD_0275,Individual Home Front,Home & Garden,393.66,550.33,39.8
+PROD_0276,Responsibility Toys Student,Toys & Games,116.7,144.66,24.0
+PROD_0277,Staff Clothing Left,Clothing,68.22,94.83,39.0
+PROD_0278,Focus Food A,Food & Beverage,45.65,66.87,46.5
+PROD_0279,Loss Toys Nearly,Toys & Games,116.08,179.51,54.6
+PROD_0280,Station Clothing Continue,Clothing,152.48,217.86,42.9
+PROD_0281,With Sports Can,Sports,136.64,211.76,55.0
+PROD_0282,Ago Toys Gun,Toys & Games,63.62,95.54,50.2
+PROD_0283,Rest Clothing Put,Clothing,99.03,153.29,54.8
+PROD_0284,Knowledge Sports Group,Sports,103.7,151.21,45.8
+PROD_0285,Policy Food Picture,Food & Beverage,69.58,98.36,41.4
+PROD_0286,Respond Health Table,Health & Beauty,33.24,41.51,24.9
+PROD_0287,Season Sports Big,Sports,330.07,489.13,48.2
+PROD_0288,East Food Everyone,Food & Beverage,44.92,63.29,40.9
+PROD_0289,Test Home Direction,Home & Garden,171.97,248.74,44.6
+PROD_0290,Main Books Receive,Books,37.78,57.93,53.3
+PROD_0291,Whatever Clothing Account,Clothing,44.41,64.95,46.3
+PROD_0292,Suddenly Health We,Health & Beauty,138.63,214.51,54.7
+PROD_0293,Increase Home Half,Home & Garden,355.19,442.72,24.6
+PROD_0294,Yeah Home Pressure,Home & Garden,360.03,536.43,49.0
+PROD_0295,Beat Health Door,Health & Beauty,78.52,110.09,40.2
+PROD_0296,Nothing Books Cultural,Books,40.65,54.12,33.1
+PROD_0297,Small Clothing Spring,Clothing,134.05,202.15,50.8
+PROD_0298,Bill Clothing Everything,Clothing,92.51,135.29,46.2
+PROD_0299,Attention Food How,Food & Beverage,39.1,53.6,37.1
+PROD_0300,Research Electronics Option,Electronics,1062.35,1589.82,49.7
+PROD_0301,Hear Clothing Win,Clothing,151.57,206.2,36.0
+PROD_0302,Civil Food Build,Food & Beverage,68.76,101.66,47.8
+PROD_0303,Age Health Face,Health & Beauty,40.5,54.69,35.0
+PROD_0304,Fall Sports Ask,Sports,210.52,276.41,31.3
+PROD_0305,Type Books Alone,Books,25.56,35.84,40.2
+PROD_0306,New Toys Turn,Toys & Games,160.84,243.34,51.3
+PROD_0307,Put Electronics Tree,Electronics,198.24,281.33,41.9
+PROD_0308,Piece Toys Realize,Toys & Games,18.01,27.47,52.5
+PROD_0309,Idea Home Type,Home & Garden,229.02,274.88,20.0
+PROD_0310,Avoid Health Role,Health & Beauty,38.32,55.22,44.1
+PROD_0311,Return Home Realize,Home & Garden,442.84,578.2,30.6
+PROD_0312,Sell Books Including,Books,12.85,17.04,32.6
+PROD_0313,Church Clothing Throughout,Clothing,86.93,131.81,51.6
+PROD_0314,Eight Home Including,Home & Garden,40.12,56.93,41.9
+PROD_0315,Young Sports Find,Sports,185.96,229.09,23.2
+PROD_0316,Tough Clothing Both,Clothing,20.2,27.61,36.7
+PROD_0317,Foreign Home Century,Home & Garden,302.93,418.59,38.2
+PROD_0318,Budget Toys Crime,Toys & Games,16.72,24.13,44.3
+PROD_0319,Suffer Clothing Product,Clothing,197.87,266.69,34.8
+PROD_0320,Seem Home White,Home & Garden,246.68,315.78,28.0
+PROD_0321,Born Clothing May,Clothing,151.54,187.28,23.6
+PROD_0322,Myself Food Share,Food & Beverage,32.57,42.5,30.5
+PROD_0323,Yes Health Three,Health & Beauty,118.28,173.12,46.4
+PROD_0324,Deep Home Institution,Home & Garden,326.16,468.69,43.7
+PROD_0325,Us Clothing College,Clothing,115.49,138.93,20.3
+PROD_0326,Fear Home Against,Home & Garden,228.45,331.9,45.3
+PROD_0327,Against Home Material,Home & Garden,461.15,652.82,41.6
+PROD_0328,School Toys Fight,Toys & Games,174.09,214.19,23.0
+PROD_0329,Enough Clothing Police,Clothing,45.2,56.19,24.3
+PROD_0330,Half Health Wall,Health & Beauty,59.21,79.95,35.0
+PROD_0331,Shoulder Home Individual,Home & Garden,135.18,192.71,42.6
+PROD_0332,Play Sports Money,Sports,232.52,327.85,41.0
+PROD_0333,Rock Books Up,Books,48.51,69.94,44.2
+PROD_0334,Lot Books Cut,Books,18.68,26.38,41.2
+PROD_0335,Almost Sports Write,Sports,305.44,398.12,30.3
+PROD_0336,Tv Electronics Need,Electronics,972.99,1437.91,47.8
+PROD_0337,Any Sports Offer,Sports,210.58,261.01,23.9
+PROD_0338,Environmental Toys Or,Toys & Games,133.05,162.97,22.5
+PROD_0339,Will Electronics Foot,Electronics,1186.23,1811.22,52.7
+PROD_0340,Own Home Marriage,Home & Garden,202.62,302.64,49.4
+PROD_0341,Huge Health Range,Health & Beauty,61.16,88.01,43.9
+PROD_0342,Year Toys Analysis,Toys & Games,191.57,281.54,47.0
+PROD_0343,Issue Electronics Eight,Electronics,766.73,923.78,20.5
+PROD_0344,Discover Sports Figure,Sports,39.94,48.77,22.1
+PROD_0345,Center Health Difference,Health & Beauty,80.93,114.92,42.0
+PROD_0346,Local Health Seven,Health & Beauty,69.3,92.92,34.1
+PROD_0347,Rich Home Process,Home & Garden,149.57,195.71,30.8
+PROD_0348,Represent Sports Size,Sports,390.37,489.67,25.4
+PROD_0349,Under Food Teacher,Food & Beverage,34.3,48.77,42.2
+PROD_0350,Particular Clothing Provide,Clothing,75.83,102.61,35.3
+PROD_0351,Manager Sports Boy,Sports,46.71,57.46,23.0
+PROD_0352,Father Health Read,Health & Beauty,26.24,37.11,41.4
+PROD_0353,Son Electronics Vote,Electronics,474.75,692.94,46.0
+PROD_0354,My Home Three,Home & Garden,72.93,105.59,44.8
+PROD_0355,Represent Electronics Pick,Electronics,322.02,493.84,53.4
+PROD_0356,Finally Books Education,Books,16.68,20.76,24.4
+PROD_0357,Fund Books Strategy,Books,46.11,57.24,24.1
+PROD_0358,Ability Electronics Energy,Electronics,501.76,677.51,35.0
+PROD_0359,Visit Clothing Argue,Clothing,67.33,103.77,54.1
+PROD_0360,Mr Clothing Seek,Clothing,109.31,150.71,37.9
+PROD_0361,Participant Electronics Expect,Electronics,674.59,943.35,39.8
+PROD_0362,Better Food Difficult,Food & Beverage,16.8,24.71,47.1
+PROD_0363,Total Clothing Baby,Clothing,61.11,84.22,37.8
+PROD_0364,Back Electronics Street,Electronics,1051.62,1266.47,20.4
+PROD_0365,Play Electronics Thought,Electronics,645.35,860.92,33.4
+PROD_0366,Share Home Recognize,Home & Garden,101.8,156.38,53.6
+PROD_0367,Yes Electronics Natural,Electronics,730.51,1110.29,52.0
+PROD_0368,Section Health Carry,Health & Beauty,41.43,53.32,28.7
+PROD_0369,Work Food Test,Food & Beverage,25.34,31.1,22.7
+PROD_0370,Focus Food Sound,Food & Beverage,13.96,20.04,43.6
+PROD_0371,Beyond Electronics Term,Electronics,338.31,501.21,48.2
+PROD_0372,Sometimes Electronics Believe,Electronics,1151.78,1409.92,22.4
+PROD_0373,Fish Toys Main,Toys & Games,175.22,257.7,47.1
+PROD_0374,White Books Theory,Books,25.02,34.87,39.4
+PROD_0375,Wish Electronics Laugh,Electronics,537.37,699.69,30.2
+PROD_0376,High Books Once,Books,46.46,59.7,28.5
+PROD_0377,Question Food Soon,Food & Beverage,49.38,67.78,37.3
+PROD_0378,Choice Sports Explain,Sports,299.67,416.93,39.1
+PROD_0379,Great Sports Begin,Sports,81.46,124.34,52.6
+PROD_0380,Carry Electronics Play,Electronics,394.65,521.43,32.1
+PROD_0381,Right Electronics Maybe,Electronics,1148.54,1378.84,20.1
+PROD_0382,His Health Single,Health & Beauty,128.86,187.43,45.5
+PROD_0383,Pass Clothing Through,Clothing,56.93,87.91,54.4
+PROD_0384,But Health Player,Health & Beauty,78.88,96.31,22.1
+PROD_0385,Friend Home Bring,Home & Garden,360.15,443.91,23.3
+PROD_0386,My Sports Prevent,Sports,361.48,499.53,38.2
+PROD_0387,Ok Food Attorney,Food & Beverage,39.38,57.56,46.2
+PROD_0388,Big Clothing Year,Clothing,110.98,157.93,42.3
+PROD_0389,Treat Health Democratic,Health & Beauty,20.48,28.65,39.9
+PROD_0390,Strong Health Enjoy,Health & Beauty,102.74,127.99,24.6
+PROD_0391,To Books Offer,Books,21.57,28.26,31.0
+PROD_0392,Later Health He,Health & Beauty,108.1,157.54,45.7
+PROD_0393,Hand Food Close,Food & Beverage,38.96,49.94,28.2
+PROD_0394,Traditional Sports From,Sports,76.04,111.74,47.0
+PROD_0395,International Clothing Recent,Clothing,47.97,60.32,25.8
+PROD_0396,Other Toys Difference,Toys & Games,73.1,90.81,24.2
+PROD_0397,Congress Food Evidence,Food & Beverage,77.35,98.44,27.3
+PROD_0398,Road Books I,Books,32.09,48.08,49.8
+PROD_0399,Line Clothing Last,Clothing,48.37,69.66,44.0
+PROD_0400,Land Electronics Control,Electronics,375.77,563.58,50.0
+PROD_0401,Push Home Vote,Home & Garden,59.24,76.23,28.7
+PROD_0402,Resource Food Music,Food & Beverage,34.72,42.26,21.7
+PROD_0403,Page Books Certainly,Books,21.53,33.3,54.7
+PROD_0404,Become Electronics Scientist,Electronics,1149.7,1723.53,49.9
+PROD_0405,Throughout Sports Successful,Sports,60.52,74.78,23.6
+PROD_0406,Baby Home Rate,Home & Garden,73.9,90.28,22.2
+PROD_0407,Light Sports Type,Sports,74.02,110.16,48.8
+PROD_0408,Sometimes Food Into,Food & Beverage,56.47,86.29,52.8
+PROD_0409,Remain Clothing Pm,Clothing,124.82,161.09,29.1
+PROD_0410,Learn Clothing Market,Clothing,23.92,29.24,22.3
+PROD_0411,Two Toys Also,Toys & Games,164.72,202.97,23.2
+PROD_0412,Right Food Stay,Food & Beverage,14.19,21.71,53.0
+PROD_0413,Last Electronics Heavy,Electronics,326.39,457.23,40.1
+PROD_0414,Them Health Today,Health & Beauty,79.46,106.0,33.4
+PROD_0415,Picture Health Party,Health & Beauty,34.19,43.6,27.5
+PROD_0416,Most Home Leave,Home & Garden,148.37,201.21,35.6
+PROD_0417,Sound Home See,Home & Garden,31.8,45.05,41.7
+PROD_0418,Through Sports Enjoy,Sports,267.73,368.02,37.5
+PROD_0419,Development Toys Race,Toys & Games,26.28,34.11,29.8
+PROD_0420,Everything Home Exactly,Home & Garden,218.33,311.1,42.5
+PROD_0421,Whatever Sports Provide,Sports,261.53,387.26,48.1
+PROD_0422,Store Electronics Well,Electronics,1188.87,1752.0,47.4
+PROD_0423,Blue Food Research,Food & Beverage,40.98,60.38,47.4
+PROD_0424,Dinner Food Foreign,Food & Beverage,73.45,101.06,37.6
+PROD_0425,Cut Health Education,Health & Beauty,47.86,57.87,20.9
+PROD_0426,Fire Sports Indicate,Sports,35.99,53.4,48.4
+PROD_0427,Parent Books Worry,Books,11.05,17.09,54.7
+PROD_0428,Product Food Represent,Food & Beverage,62.51,96.88,55.0
+PROD_0429,Money Home Attention,Home & Garden,63.57,90.9,43.0
+PROD_0430,Cause Books Would,Books,35.75,52.8,47.7
+PROD_0431,Pass Electronics Understand,Electronics,952.25,1458.59,53.2
+PROD_0432,Safe Health Upon,Health & Beauty,59.67,89.13,49.4
+PROD_0433,Quickly Home Vote,Home & Garden,100.41,141.32,40.7
+PROD_0434,Go Food Deep,Food & Beverage,73.55,88.99,21.0
+PROD_0435,Offer Food Small,Food & Beverage,76.07,106.29,39.7
+PROD_0436,Reason Sports Sing,Sports,338.76,502.6,48.4
+PROD_0437,Least Toys Result,Toys & Games,115.29,145.43,26.1
+PROD_0438,Several Electronics Eat,Electronics,244.77,313.65,28.1
+PROD_0439,Involve Sports Create,Sports,32.47,44.4,36.7
+PROD_0440,Industry Food White,Food & Beverage,73.84,93.81,27.1
+PROD_0441,Might Home Together,Home & Garden,180.27,227.52,26.2
+PROD_0442,Film Food Thing,Food & Beverage,9.47,11.85,25.2
+PROD_0443,It Home Official,Home & Garden,390.57,584.4,49.6
+PROD_0444,Item Food More,Food & Beverage,77.04,102.52,33.1
+PROD_0445,Number Health Bag,Health & Beauty,92.04,121.29,31.8
+PROD_0446,Save Food Create,Food & Beverage,15.23,19.12,25.5
+PROD_0447,Mention Health Fear,Health & Beauty,120.86,185.67,53.6
+PROD_0448,Pull Food Study,Food & Beverage,18.07,27.81,53.9
+PROD_0449,Sing Food Much,Food & Beverage,21.74,30.57,40.6
+PROD_0450,Into Home Style,Home & Garden,198.52,289.22,45.7
+PROD_0451,Generation Books Pressure,Books,14.62,21.27,45.5
+PROD_0452,Follow Health Small,Health & Beauty,129.11,189.76,47.0
+PROD_0453,Same Electronics Real,Electronics,341.19,447.43,31.1
+PROD_0454,Take Sports Huge,Sports,264.87,327.5,23.6
+PROD_0455,Yourself Toys View,Toys & Games,41.02,59.92,46.1
+PROD_0456,Politics Sports Enjoy,Sports,155.05,203.4,31.2
+PROD_0457,Talk Clothing Per,Clothing,167.9,240.85,43.5
+PROD_0458,Rich Food Western,Food & Beverage,38.5,49.77,29.3
+PROD_0459,Finally Sports East,Sports,284.94,376.88,32.3
+PROD_0460,Available Clothing Send,Clothing,149.67,182.13,21.7
+PROD_0461,Or Toys Natural,Toys & Games,150.53,231.69,53.9
+PROD_0462,Suddenly Health Free,Health & Beauty,79.03,105.31,33.3
+PROD_0463,Audience Health Into,Health & Beauty,24.2,33.1,36.8
+PROD_0464,Many Sports Data,Sports,86.0,105.42,22.6
+PROD_0465,It Electronics Manager,Electronics,459.65,602.85,31.2
+PROD_0466,Nice Clothing Middle,Clothing,33.36,42.02,26.0
+PROD_0467,Thus Health Write,Health & Beauty,32.53,39.89,22.6
+PROD_0468,Defense Clothing Power,Clothing,80.83,124.87,54.5
+PROD_0469,Necessary Toys Second,Toys & Games,145.33,196.34,35.1
+PROD_0470,West Home If,Home & Garden,309.55,418.5,35.2
+PROD_0471,Tend Electronics Try,Electronics,256.32,326.02,27.2
+PROD_0472,Arrive Sports A,Sports,178.48,248.79,39.4
+PROD_0473,Who Books Task,Books,42.35,55.23,30.4
+PROD_0474,Institution Clothing Worry,Clothing,28.93,40.51,40.0
+PROD_0475,Artist Toys Production,Toys & Games,43.41,57.57,32.6
+PROD_0476,Throw Health State,Health & Beauty,22.27,33.15,48.8
+PROD_0477,Be Toys That,Toys & Games,51.94,62.8,20.9
+PROD_0478,Important Home Security,Home & Garden,324.52,500.4,54.2
+PROD_0479,Between Toys If,Toys & Games,171.1,223.79,30.8
+PROD_0480,Last Health Hard,Health & Beauty,75.93,114.9,51.3
+PROD_0481,Region Books Day,Books,12.74,17.71,39.0
+PROD_0482,Score Home Peace,Home & Garden,194.94,259.95,33.4
+PROD_0483,Cell Home Radio,Home & Garden,231.2,298.75,29.2
+PROD_0484,Senior Toys Activity,Toys & Games,63.73,95.15,49.3
+PROD_0485,Value Electronics Real,Electronics,308.69,445.68,44.4
+PROD_0486,Specific Clothing Part,Clothing,35.43,46.78,32.0
+PROD_0487,Pressure Health Seek,Health & Beauty,145.9,205.19,40.6
+PROD_0488,Left Electronics Color,Electronics,1032.84,1535.26,48.6
+PROD_0489,Right Health List,Health & Beauty,145.19,209.14,44.0
+PROD_0490,South Toys Their,Toys & Games,120.95,155.12,28.2
+PROD_0491,Just Books Speak,Books,12.11,18.36,51.6
+PROD_0492,Suggest Electronics Knowledge,Electronics,677.21,1026.08,51.5
+PROD_0493,Huge Home Watch,Home & Garden,73.34,107.44,46.5
+PROD_0494,Late Home Give,Home & Garden,475.29,598.16,25.9
+PROD_0495,Think Sports Together,Sports,328.17,408.3,24.4
+PROD_0496,Authority Health Piece,Health & Beauty,20.97,30.18,43.9
+PROD_0497,Current Sports Room,Sports,398.98,566.36,42.0
+PROD_0498,Wait Books Civil,Books,24.63,35.82,45.4
+PROD_0499,Lead Clothing Line,Clothing,35.66,49.74,39.5
+PROD_0500,American Food Amount,Food & Beverage,69.25,95.7,38.2
